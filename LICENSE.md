@@ -1,4 +1,4 @@
-# 
+# vip blur sniper bot | trait-analysis + simulation-mode is the best blur sniper bot, featuring trait-analysis and simulation-mode. Fast, smart, and optimized for NFT trading on
 
 
 
